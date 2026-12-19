@@ -6,11 +6,13 @@
 
 ## 日本語
 
-**情報の価値を、投稿ごとに交換できるSNS**
+**情報の価値を投稿ごとに交換し、人とAIで知識を育てるSNS**
 
-土曜の朝、駅前のカフェでゆっくり本が読めた。その感想は無料のまま共有できます。さらに詳しい情報を届けたいときだけ、店名と静かな席の選び方を別のオファーにします。小さなフリマのように、どの投稿に何を添え、何と交換するかを投稿者が選びます。
+「土曜の朝、静かに本が読めるカフェは？」。普通の投稿や返信は無料のまま。詳しい席の情報など、本人が交換したいものだけを別のオファーにできる。内容や対価の提案が変わった場合も、双方が同じ条件に合意するまで交換は成立しない。
 
-買い手が価格や内容を変えて提案したら、売り手がその版を承認し、買い手が同じ条件に同意して初めて交換が成立します。元の投稿は無料のままです。
+将来構想は、本人が共有を認めた範囲で、質問・回答・利用条件・使った結果を結び、**次の人が使える知識グラフ**にすること。「人気の店」ではなく「土曜の朝に一人で読書しやすかった席」を、元の体験と条件までたどれる。AIは関連する知識のつながりを提案し、人はそのつながりを確かめ、直し、新しい体験を加える。ユーザーは情報の消費者にとどまらず、何を共有・交換するかを決め、知識を一緒に育てる側にもなる。
+
+**研究仮説：** 同じ情報を文章だけで検索する場合に比べ、グラフでたどれるようにすると、条件の細かい問いに根拠つきで答えやすくなる。架空データで回答の適合度と根拠をたどれた割合を比較する。現行デモで試せるのは投稿と模擬交換までで、知識グラフとその効果は未検証。
 
 [日本語の画面と仕組み](images/DETUNE-JA.png) · [English](#english)
 
@@ -20,11 +22,13 @@
 
 ## English
 
-**A social network for exchanging the value of information, one post at a time.**
+**A social network where people exchange information one post at a time and build knowledge together with AI**
 
-Imagine sharing a quiet Saturday morning at a café near the station. That post stays free. If you want to offer more, you can list the café name and seating tips separately. Like a small flea market, you decide what to offer and what to ask for in return.
+“Where can I read in peace over coffee on a Saturday morning?” Ordinary posts and replies stay free. If someone wants to exchange more detailed information, such as which seat was quiet, they can make a separate offer. If the terms change, the exchange only goes through once both people agree to the same version.
 
-A buyer can propose a different price or a smaller set of details. The seller approves that revision and the buyer confirms the same terms before the exchange goes through. The original post stays free.
+The longer-term idea is to link questions, answers, conditions, and what happened when someone used the advice, using only what people agree to share. This creates a **knowledge graph that others can use**. Instead of browsing popular cafés, someone could look for a seat that worked well for reading alone on a Saturday morning and trace the result back to the original experience. AI suggests connections; people verify them, correct them, and add new experiences. Users become more than consumers: they decide what to share or exchange and help build the knowledge that others can use.
+
+**Research hypothesis:** Compared with searching the same information as plain text, following links in a knowledge graph may help people answer specific questions with traceable evidence. A pilot with fictional data would compare answer relevance and the share of answers traceable to their source. The current demo supports posting and simulated exchanges; we have not tested the knowledge graph or its effects.
 
 [English screenshot and guide](images/DETUNE-EN.png) · [日本語](#日本語)
 
